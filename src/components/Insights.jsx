@@ -9,7 +9,7 @@ const defaultPosts = [
   {
     title: "How to Build a Brand That Stands Out in a Crowded Market",
     date: "April 21, 2025",
-    image: "/why-brand-together.jpg",
+    image: "/why-brand-together.webp",
     className: "featured-post",
   },
   {

@@ -223,7 +223,7 @@ export default function WebDesignPage() {
         <div className="wds-hero-visual">
           <img
             className="wds-hero-showcase"
-            src="/web-design-responsive-showcase.png"
+            src="/web-design-responsive-showcase.webp"
             alt="Responsive ecommerce website displayed across desktop, tablet and mobile devices"
             width="1566"
             height="1004"
@@ -287,7 +287,7 @@ export default function WebDesignPage() {
         <SectionHeading eyebrow="Built for people" title="Responsive and Accessible by Design" copy="Responsive behaviour is planned from the beginning. Accessibility remains shared across design, content, development and final testing." />
         <div className="wds-device-stage">
           <img
-            src="/responsive-accessible-design-showcase.png"
+            src="/responsive-accessible-design-showcase.webp"
             alt="Responsive restaurant website displayed across desktop, tablet and mobile devices"
             width="1672"
             height="941"

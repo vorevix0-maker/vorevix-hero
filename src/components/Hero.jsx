@@ -1,4 +1,7 @@
-import { Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
+import { trackContactClick } from "../lib/analytics";
+import { WHATSAPP_URL } from "../lib/contactInfo";
 import "./Hero.css";
 
 export default function Hero() {
@@ -7,12 +10,12 @@ export default function Hero() {
       <div className="hero-editorial-heading">
         <h1 className="hero-title">
           <span className="hero-heading-row">
-            <span className="hero-line hero-line-serif">Digital Solutions</span>
+            <span className="hero-line hero-line-serif">Digital Solutions</span>{" "}
             <span className="hero-line hero-line-connector">for</span>
-          </span>
+          </span>{" "}
           <span className="hero-heading-row">
-            <span className="hero-line hero-line-accent">Businesses Ready</span>
-            <span className="hero-line hero-line-connector hero-line-to">to</span>
+            <span className="hero-line hero-line-accent">Businesses Ready</span>{" "}
+            <span className="hero-line hero-line-connector hero-line-to">to</span>{" "}
             <span className="hero-line hero-line-final"><strong>Grow</strong></span>
           </span>
         </h1>
@@ -20,7 +23,7 @@ export default function Hero() {
 
       <div className="hero-cinematic">
         <img
-          src="/images/hero-digital-team.png"
+          src="/images/hero-digital-team.webp"
           alt="Business team reviewing digital strategy materials"
           width="1536"
           height="1024"
@@ -32,11 +35,26 @@ export default function Hero() {
       <div className="hero-lower-strip">
         <p className="hero-kicker hero-intro">Vorevix is a full-service digital agency that combines strategy, branding, UI/UX design, web design, web development, SEO and digital marketing around clear business objectives.</p>
 
+        <div className="hero-actions">
+          <a className="hero-action-primary" href="/contact">
+            Book a Free Consultation <ArrowRight size={18} aria-hidden="true" />
+          </a>
+          <a
+            className="hero-action-secondary"
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => trackContactClick("whatsapp_hero")}
+          >
+            <FaWhatsapp size={20} aria-hidden="true" /> WhatsApp Us
+          </a>
+        </div>
+
         <div className="hero-trust" aria-label="Trusted by businesses across industries">
           <div className="hero-trust-avatars" aria-hidden="true">
-            <img src="/client-1.png" alt="" />
-            <img src="/client-2.png" alt="" />
-            <img src="/client-3.png" alt="" />
+            <img src="/client-1.webp" alt="" />
+            <img src="/client-2.webp" alt="" />
+            <img src="/client-3.webp" alt="" />
             <span className="hero-trust-icon"><Check size={22} /></span>
           </div>
           <p>Trusted by Businesses<br />Across Industries</p>

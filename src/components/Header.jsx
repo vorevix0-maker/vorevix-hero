@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
+import { getPathname } from "../lib/pathname";
 import "./Header.css";
 
 const serviceLinks = [
@@ -14,7 +15,7 @@ const serviceLinks = [
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
-  const pathname = window.location.pathname;
+  const pathname = getPathname();
   const useHomeHeader = true;
 
   useEffect(() => {
@@ -91,9 +92,6 @@ export default function Header() {
 
         <a className={`header-link ${currentPage("/portfolio") ? "active" : ""}`} href="/portfolio" {...(currentPage("/portfolio") ? { "aria-current": "page" } : {})}>
           Portfolio
-        </a>
-        <a className={`header-link ${currentPage("/blog") ? "active" : ""}`} href="/blog" {...(currentPage("/blog") ? { "aria-current": "page" } : {})}>
-          Blog
         </a>
 
         <a className={`mobile-nav-contact ${currentPage("/contact") ? "active" : ""}`} href="/contact" {...(currentPage("/contact") ? { "aria-current": "page" } : {})}>

@@ -1,0 +1,33 @@
+/* Sits directly above the scroll-to-top button (44px tall, same right edge). */
+.whatsapp-button {
+  position: fixed;
+  z-index: 1000;
+  right: clamp(16px, 2.2vw, 30px);
+  bottom: calc(clamp(16px, 2.2vw, 30px) + 56px);
+  width: 52px;
+  height: 52px;
+  margin-right: -4px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #25d366;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(18, 140, 126, 0.35);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.whatsapp-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(18, 140, 126, 0.45);
+}
+
+.whatsapp-button:focus-visible {
+  outline: 3px solid rgba(37, 211, 102, 0.5);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-button {
+    transition: none;
+  }
+}

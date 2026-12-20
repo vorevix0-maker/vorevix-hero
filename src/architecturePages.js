@@ -27,6 +27,8 @@ export const architecturePages = [
   },
   {
     path: "/blog",
+    // No posts yet. Remove this flag and add /blog to sitemap.xml once articles are published.
+    noindex: true,
     title: "Blog | Vorevix",
     description: "Visit the Vorevix blog area for future insights about web design, development, SEO, branding and digital marketing.",
     eyebrow: "Insights",
@@ -35,57 +37,6 @@ export const architecturePages = [
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Blog" },
-    ],
-  },
-  {
-    path: "/locations",
-    title: "Locations | Vorevix",
-    description: "Explore the Vorevix locations hub for businesses seeking digital services across Australia, New Zealand and the UAE.",
-    eyebrow: "Locations",
-    h1: "Locations We Serve",
-    intro: "Explore the regional areas prepared for Vorevix services across Australia, New Zealand and the United Arab Emirates.",
-    breadcrumbs: [
-      { label: "Home", href: "/" },
-      { label: "Locations" },
-    ],
-  },
-  {
-    path: "/locations/australia",
-    title: "Digital Services in Australia | Vorevix",
-    description: "Explore the Vorevix Australia service area for future information about web, SEO, branding and digital support.",
-    eyebrow: "Location",
-    h1: "Digital Services in Australia",
-    intro: "A regional page prepared for future information about Vorevix services for businesses across Australia.",
-    breadcrumbs: [
-      { label: "Home", href: "/" },
-      { label: "Locations", href: "/locations" },
-      { label: "Australia" },
-    ],
-  },
-  {
-    path: "/locations/new-zealand",
-    title: "Digital Services in New Zealand | Vorevix",
-    description: "Explore the Vorevix New Zealand service area for future information about web, SEO, branding and digital support.",
-    eyebrow: "Location",
-    h1: "Digital Services in New Zealand",
-    intro: "A regional page prepared for future information about Vorevix services for businesses across New Zealand.",
-    breadcrumbs: [
-      { label: "Home", href: "/" },
-      { label: "Locations", href: "/locations" },
-      { label: "New Zealand" },
-    ],
-  },
-  {
-    path: "/locations/united-arab-emirates",
-    title: "Digital Services in the UAE | Vorevix",
-    description: "Explore the Vorevix UAE service area for future information about web, SEO, branding and digital support.",
-    eyebrow: "Location",
-    h1: "Digital Services in the United Arab Emirates",
-    intro: "A regional page prepared for future information about Vorevix services for businesses across the United Arab Emirates.",
-    breadcrumbs: [
-      { label: "Home", href: "/" },
-      { label: "Locations", href: "/locations" },
-      { label: "United Arab Emirates" },
     ],
   },
 ];

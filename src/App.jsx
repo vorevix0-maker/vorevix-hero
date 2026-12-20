@@ -62,9 +62,12 @@ import { brandingAustraliaFaqs } from "./brandingAustraliaFaqs";
 import UiUxAustraliaPage from "./components/UiUxAustraliaPage";
 import { uiUxAustraliaFaqs } from "./uiUxAustraliaFaqs";
 import { webDevelopmentFaqs } from "./webDevelopmentFaqs";
+import { getPathname } from "./lib/pathname";
 
 const siteUrl = "https://www.vorevix.com";
 const logoUrl = `${siteUrl}/logo.png`;
+// 1200x630 card image for link previews (WhatsApp, LinkedIn, Facebook, X).
+const socialCardUrl = `${siteUrl}/og-image.jpg`;
 const homeTitle = "Full-Service Digital Agency for Growing Businesses | Vorevix";
 const homeDescription = "Vorevix is a full-service digital agency providing branding, UI/UX design, web design, development, SEO and digital marketing for growing businesses.";
 const homeCanonical = `${siteUrl}/`;
@@ -78,7 +81,7 @@ const brandDescription =
 const defaultOpenGraph = {
   type: "website",
   siteName: "Vorevix",
-  image: logoUrl,
+  image: socialCardUrl,
   imageAlt: "Vorevix logo",
 };
 
@@ -376,8 +379,8 @@ const legalPages = {
 };
 
 function App() {
-  const pathname = window.location.pathname;
-  const legalPage = legalPages[window.location.pathname];
+  const pathname = getPathname();
+  const legalPage = legalPages[pathname];
   const servicePage = services.find((page) => page.path === pathname);
   const architecturePage = architecturePages.find((page) => page.path === pathname);
 
@@ -413,7 +416,7 @@ function App() {
             card: "summary_large_image",
             title,
             description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[
@@ -913,7 +916,7 @@ function App() {
             card: "summary_large_image",
             title,
             description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[
@@ -990,7 +993,7 @@ function App() {
             card: "summary_large_image",
             title,
             description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[
@@ -1048,7 +1051,7 @@ function App() {
             card: "summary_large_image",
             title,
             description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[
@@ -1096,7 +1099,7 @@ function App() {
           title={architecturePage.title}
           description={architecturePage.description}
           canonical={canonical}
-          robots="index, follow"
+          robots={architecturePage.noindex ? "noindex, follow" : "index, follow"}
           openGraph={{
             title: architecturePage.title,
             description: architecturePage.description,
@@ -1107,7 +1110,7 @@ function App() {
             card: "summary_large_image",
             title: architecturePage.title,
             description: architecturePage.description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={breadcrumbSchema(breadcrumbItems)}
@@ -1137,7 +1140,7 @@ function App() {
             card: "summary_large_image",
             title: portfolioTitle,
             description: portfolioDescription,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={breadcrumbSchema([
@@ -1171,7 +1174,7 @@ function App() {
             card: "summary_large_image",
             title: legalPage.title,
             description: legalPage.description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={breadcrumbSchema([
@@ -1186,8 +1189,8 @@ function App() {
     );
   }
 
-  if (pathname === servicesPage.path || pathname === `${servicesPage.path}/`) {
-    const canonical = `${siteUrl}${servicesPage.path}/`;
+  if (pathname === servicesPage.path) {
+    const canonical = `${siteUrl}${servicesPage.path}`;
     const serviceSchema = {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -1250,7 +1253,7 @@ function App() {
             card: "summary_large_image",
             title: servicesPage.title,
             description: servicesPage.description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[
@@ -1293,7 +1296,7 @@ function App() {
             card: "summary_large_image",
             title,
             description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[
@@ -1370,7 +1373,7 @@ function App() {
             card: "summary_large_image",
             title: servicePage.title,
             description: servicePage.description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[
@@ -1419,7 +1422,7 @@ function App() {
             card: "summary_large_image",
             title: aboutPage.title,
             description: aboutPage.description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={breadcrumbSchema([
@@ -1463,7 +1466,7 @@ function App() {
             card: "summary_large_image",
             title: contactPage.title,
             description: contactPage.description,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[
@@ -1501,7 +1504,7 @@ function App() {
             card: "summary_large_image",
             title: homeTitle,
             description: homeDescription,
-            image: logoUrl,
+            image: socialCardUrl,
             imageAlt: "Vorevix logo",
           }}
           schema={[organizationSchema, websiteSchema, homepageWebPageSchema, homepageFaqSchema]}
@@ -1536,7 +1539,7 @@ function App() {
           title: "Page Not Found | Vorevix",
           description:
             "The page you are looking for could not be found. Return to Vorevix home, services, or contact page.",
-          image: logoUrl,
+          image: socialCardUrl,
           imageAlt: "Vorevix logo",
         }}
       />

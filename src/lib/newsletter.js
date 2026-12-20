@@ -12,13 +12,13 @@ function getCleanEmail(formData) {
 
 export async function subscribeToNewsletter(formData) {
   if (!SUPABASE_URL || !SUPABASE_ANON_KEY) {
-    throw new Error("Supabase environment variables missing hain.");
+    throw new Error("The newsletter form is not configured yet.");
   }
 
   const email = getCleanEmail(formData);
 
   if (!email) {
-    throw new Error("Email enter karein.");
+    throw new Error("Please enter your email address.");
   }
 
   const response = await fetch(`${SUPABASE_URL}/rest/v1/newsletter_subscribers`, {

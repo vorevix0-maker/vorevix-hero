@@ -1,4 +1,7 @@
 {
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/services/web-development",
@@ -39,12 +42,32 @@
       "source": "/services/digital-marketing-australia",
       "destination": "/australia/digital-marketing",
       "permanent": true
+    },
+    {
+      "source": "/locations",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/locations/australia",
+      "destination": "/australia/web-design",
+      "permanent": true
+    },
+    {
+      "source": "/locations/new-zealand",
+      "destination": "/new-zealand/web-design",
+      "permanent": true
+    },
+    {
+      "source": "/locations/united-arab-emirates",
+      "destination": "/united-arab-emirates/web-design",
+      "permanent": true
     }
   ],
   "rewrites": [
     {
-      "source": "/((?!.*\\.).*)",
-      "destination": "/index.html"
+      "source": "/dashboard",
+      "destination": "/app-shell.html"
     }
   ],
   "headers": [

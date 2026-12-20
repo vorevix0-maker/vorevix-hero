@@ -54,9 +54,9 @@ const businessTypes = [
 ];
 
 const internationalMarkets = [
-  ["Australia", "/locations/australia", "Connected strategy, branding, design, development, SEO and digital marketing support for Australian businesses.", "/images/flag-australia.svg"],
-  ["New Zealand", "/locations/new-zealand", "Digital services for New Zealand organisations seeking stronger brands, websites, customer experiences and online visibility.", "/images/flag-new-zealand.jpg"],
-  ["United Arab Emirates", "/locations/united-arab-emirates", "Digital solutions for businesses building, improving or expanding their presence in the UAE.", "/images/flag-uae.png"],
+  ["Australia", "/australia/web-design", "Connected strategy, branding, design, development, SEO and digital marketing support for Australian businesses.", "/images/flag-australia.svg"],
+  ["New Zealand", "/new-zealand/web-design", "Digital services for New Zealand organisations seeking stronger brands, websites, customer experiences and online visibility.", "/images/flag-new-zealand.jpg"],
+  ["United Arab Emirates", "/united-arab-emirates/web-design", "Digital solutions for businesses building, improving or expanding their presence in the UAE.", "/images/flag-uae.png"],
 ];
 
 const performanceBenefits = [
@@ -75,7 +75,7 @@ const performanceBenefits = [
 ];
 
 function Block({ number, title, children, className = "" }) {
-  return <section className={`homepage-seo-block ${className}`}><div className="homepage-seo-block-heading"><span>{number}</span><h2>{title}</h2></div>{children}</section>;
+  return <section className={`homepage-seo-block ${className}`}><div className="homepage-seo-block-heading">{number ? <span>{number}</span> : null}<h2>{title}</h2></div>{children}</section>;
 }
 
 function ServicesScroller() {
@@ -198,7 +198,7 @@ export default function HomepageSeoContent() {
       </div>
     </section>
 
-    <Block number="06" title="Selected Digital Work"><div className="homepage-feature"><img src="/portfolio/portfolio-brand-hero.jpg" alt="Selected Vorevix branding project" width="1200" height="675" loading="lazy" decoding="async"/><div><p>Our work combines business thinking, design and technical execution.</p><p>Each project begins with a specific challenge and is shaped around the requirements of the organisation, its audience and the intended outcome.</p><p>Explore selected projects to understand how branding, user experience, development, SEO and marketing can be connected within one solution.</p><p>Any performance results presented in case studies should be based on approved and verifiable project data rather than estimates or unsupported marketing claims.</p><a className="homepage-text-link" href="/portfolio">View Our Portfolio <ArrowRight size={16} aria-hidden="true"/></a></div></div></Block>
+    <Block title="Selected Digital Work"><div className="homepage-feature"><img src="/portfolio/portfolio-brand-hero.jpg" alt="Selected Vorevix branding project" width="1200" height="675" loading="lazy" decoding="async"/><div><p>Our work combines business thinking, design and technical execution.</p><p>Each project begins with a specific challenge and is shaped around the requirements of the organisation, its audience and the intended outcome.</p><p>Recent projects include packaging and campaign visuals for Arshi Natural Products, and perfume branding for A&amp;S Botanics and Dastaan.</p><a className="homepage-text-link" href="/portfolio">View Our Portfolio <ArrowRight size={16} aria-hidden="true"/></a></div></div></Block>
 
     <section className="homepage-process-flow" aria-labelledby="homepage-process-title">
       <div className="homepage-process-heading">
@@ -264,10 +264,6 @@ export default function HomepageSeoContent() {
           </article>
         ))}
       </div>
-      <div className="homepage-international-notes">
-        <p>The homepage remains globally positioned, while dedicated country and service pages can address location-specific search intent.</p>
-        <p>Regional availability does not imply a local office, local employees or a physical presence unless independently verified.</p>
-      </div>
     </section>
 
     <section className="homepage-performance" aria-labelledby="homepage-performance-title">
@@ -298,8 +294,6 @@ export default function HomepageSeoContent() {
       </div>
     </section>
 
-    <Block number="11" title="What Clients Say About Working With Vorevix"><p>Client feedback can help potential customers understand the quality of communication, collaboration, delivery and ongoing support.</p><a className="homepage-text-link" href="/portfolio">View Our Portfolio <ArrowRight size={16} aria-hidden="true"/></a></Block>
-
     <section className="homepage-faqs" aria-labelledby="homepage-faq-title">
       <div className="homepage-faq-heading">
         <span>FAQs</span>
@@ -309,8 +303,6 @@ export default function HomepageSeoContent() {
       <FaqList />
       <p className="homepage-faq-contact">Have another question? <a href="/contact">Contact Us <ArrowRight size={14} aria-hidden="true" /></a></p>
     </section>
-
-    <Block number="13" title="Insights for Better Digital Decisions"><p>Explore practical insights covering website strategy, web design, web development, SEO, branding, UI/UX, digital marketing and business growth.</p><p>Useful and original content can help businesses make informed digital decisions while strengthening the clarity, topical relevance and machine-readable understanding of the Vorevix website.</p><a className="homepage-text-link" href="/blog">View All Insights <ArrowRight size={16} aria-hidden="true"/></a></Block>
 
     <section className="homepage-seo-cta"><div><h2>Ready to Build What Comes Next?</h2><p>Tell us what you are launching, improving or trying to grow.</p><p>Partner with a full-service digital agency that can support your business from early strategy through branding, design, development, launch and ongoing improvement.</p><p>We will help identify the right combination of services for your goals, priorities and stage of growth.</p></div><div className="homepage-cta-links"><a href="/contact">Start a Conversation</a><a href="/portfolio">View Our Work</a></div></section>
   </div>;

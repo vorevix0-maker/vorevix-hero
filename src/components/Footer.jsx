@@ -7,7 +7,6 @@ const companyLinks = [
   { label: "Home", href: "/#home" },
   { label: "About", href: "/about" },
   { label: "Portfolio", href: "/portfolio" },
-  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -21,9 +20,9 @@ const services = [
 ];
 
 const locations = [
-  { label: "Australia", href: "/locations/australia" },
-  { label: "New Zealand", href: "/locations/new-zealand" },
-  { label: "United Arab Emirates", href: "/locations/united-arab-emirates" },
+  { label: "Australia", href: "/australia/web-design" },
+  { label: "New Zealand", href: "/new-zealand/web-design" },
+  { label: "United Arab Emirates", href: "/united-arab-emirates/web-design" },
 ];
 
 const legalLinks = [
@@ -168,7 +167,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>Â© 2026 Vorevix. All rights reserved.</p>
+          <p>&copy; 2026 Vorevix. All rights reserved.</p>
         </div>
       </div>
     </footer>

@@ -169,7 +169,7 @@ export default function WebDesignNewZealandPage() {
                 <p>{body}</p>
               </div>
               {visual === "responsive"
-                ? <img src="/responsive-accessible-design-showcase.png" alt="Responsive website shown across desktop, tablet and mobile screens" width="1672" height="941" loading="lazy" />
+                ? <img src="/responsive-accessible-design-showcase.webp" alt="Responsive website shown across desktop, tablet and mobile screens" width="1672" height="941" loading="lazy" />
                 : <InterfaceVisual type={visual} />}
             </article>
           ))}

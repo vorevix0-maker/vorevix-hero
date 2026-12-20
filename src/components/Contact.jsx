@@ -1,5 +1,6 @@
 import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 import { useState } from "react";
+import { trackLead } from "../lib/analytics";
 import { submitContactLead } from "../lib/contactLeads";
 import "./Contact.css";
 
@@ -35,18 +36,17 @@ export default function Contact() {
 
     try {
       await submitContactLead(new FormData(form));
+      trackLead("contact_form");
       form.reset();
       setFormStatus({
         type: "success",
-        message: "Message sent. Vorevix team will contact you soon.",
+        message: "Message sent. The Vorevix team will contact you soon.",
       });
     } catch (error) {
-      const detail = error instanceof Error ? error.message : "";
       setFormStatus({
         type: "error",
-        message: detail
-          ? `Message send nahi hua: ${detail}`
-          : "Message send nahi hua. Please thori dair baad try karein.",
+        message:
+          "Your message could not be sent. Please try again in a few minutes or email contact@vorevix.com.",
       });
       console.error(error);
     } finally {
@@ -58,9 +58,9 @@ export default function Contact() {
     <section className="contact-section" id="contact">
       <div className="contact-wrap">
         <div className="contact-heading">
-          <h2 className="contact-title">
+          <h1 className="contact-title">
             Contact <span>Us</span>
-          </h2>
+          </h1>
         </div>
 
         <div className="contact-layout">
@@ -100,30 +100,32 @@ export default function Contact() {
 
             <label>
               Name*
-              <input type="text" name="name" placeholder="Your Full Name" required />
+              <input type="text" name="name" placeholder="Your Full Name" autoComplete="name" required />
             </label>
 
             <label>
               Email*
-              <input type="email" name="email" placeholder="Your Email Address" required />
+              <input type="email" name="email" placeholder="Your Email Address" autoComplete="email" required />
             </label>
 
             <label>
-              Phone Number*
-              <input type="tel" name="phone" placeholder="+92 3185403464" required />
+              Phone / WhatsApp (optional)
+              <input type="tel" name="phone" placeholder="Include your country code" autoComplete="tel" />
             </label>
 
             <label>
-              Subject*
+              Service*
               <select name="service" defaultValue="" required>
                 <option value="" disabled>
                   Select service
                 </option>
-                <option>Branding</option>
+                <option>Web Design</option>
                 <option>Web Development</option>
-                <option>Social Media Marketing</option>
-                <option>SEO Optimization</option>
-                <option>Software Solutions & App Development</option>
+                <option>UI/UX Design</option>
+                <option>Branding</option>
+                <option>SEO Services</option>
+                <option>Digital Marketing</option>
+                <option>Not sure yet</option>
               </select>
             </label>
 

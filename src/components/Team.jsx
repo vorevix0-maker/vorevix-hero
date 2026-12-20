@@ -4,31 +4,31 @@ const teamMembers = [
   {
     name: "Aqib Hussian Shah",
     role: "Founder & CEO, Marketing Director",
-    image: "/team-aqib-founder.png",
+    image: "/team-aqib-founder.webp",
     className: "team-founder",
   },
   {
     name: "Ayan Iqbal",
     role: "Branding Specialist",
-    image: "/team-branding.png",
+    image: "/team-branding.webp",
     className: "team-creative",
   },
   {
     name: "Zulkifal Hussain",
     role: "Web & App Developer",
-    image: "/team-web-app.png",
+    image: "/team-web-app.webp",
     className: "team-developer",
   },
   {
     name: "Obaidullah",
     role: "Social Media Marketing Specialist",
-    image: "/team-social-media.png",
+    image: "/team-social-media.webp",
     className: "team-designer",
   },
   {
     name: "Zohaib Khan",
     role: "SEO Optimization Specialist",
-    image: "/team-seo.png",
+    image: "/team-seo.webp",
     className: "team-marketer",
   },
 ];

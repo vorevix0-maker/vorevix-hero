@@ -1,13 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap");
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
 @import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
-@font-face {
-  font-family: "Eurostile Extended";
-  src: url("/fonts/EurostileExtended.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
+/* "Eurostile Extended" is named in a few font stacks but is not loaded: the only
+   copy in public/fonts (EurostileExtendedBlack.ttf) is rejected by browsers as
+   corrupt, so those headings use the Montserrat fallback. To enable it, add a
+   valid licensed .woff2 to public/fonts and declare an @font-face for it here. */
 
 *,
 *::before,

@@ -32,7 +32,7 @@ export async function loginAdmin(email, password) {
   });
 
   if (!response.ok) {
-    throw new Error("Login failed. Email/password check karein.");
+    throw new Error("Login failed. Check your email and password.");
   }
 
   const data = await response.json();

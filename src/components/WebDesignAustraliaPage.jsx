@@ -198,7 +198,7 @@ export default function WebDesignAustraliaPage() {
           </div>
         </div>
         <div className="wdaus-hero-visual" aria-label="Responsive website design preview">
-          <img src="/web-design-responsive-showcase.png" alt="Responsive website previews demonstrating professional web design for Australian businesses" width="1536" height="1024" fetchPriority="high" />
+          <img src="/web-design-responsive-showcase.webp" alt="Responsive website previews demonstrating professional web design for Australian businesses" width="1536" height="1024" fetchPriority="high" />
         </div>
       </Reveal>
 
@@ -237,7 +237,7 @@ export default function WebDesignAustraliaPage() {
           <div className="wdaus-performance-system">
             <img
               className="wdaus-performance-image"
-              src="/australia-web-design-performance.png"
+              src="/australia-web-design-performance.webp"
               alt="Responsive travel website displayed across desktop monitors and mobile devices"
               width="1536"
               height="1348"

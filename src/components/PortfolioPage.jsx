@@ -77,46 +77,46 @@ const botanicsVisuals = [
   {
     title: "A&S Botanics Hero Collection",
     category: "Website Hero",
-    image: "/portfolio/as-botanics-hero.jpg",
+    image: "/portfolio/as-botanics-hero.webp",
     span: "wide",
   },
   {
     title: "Two Scents, One Connection",
     category: "Couple Campaign",
-    image: "/portfolio/as-botanics-couple-light.jpg",
+    image: "/portfolio/as-botanics-couple-light.webp",
   },
   {
     title: "Nexor Sunset Creative",
     category: "Product Visual",
-    image: "/portfolio/as-botanics-nexor.jpg",
+    image: "/portfolio/as-botanics-nexor.webp",
   },
   {
     title: "Avectus Nature Creative",
     category: "Product Visual",
-    image: "/portfolio/as-botanics-avectus.jpg",
+    image: "/portfolio/as-botanics-avectus.webp",
   },
   {
     title: "Florse Premium Visual",
     category: "Product Visual",
-    image: "/portfolio/as-botanics-florse.jpg",
+    image: "/portfolio/as-botanics-florse.webp",
   },
   {
     title: "Dark Couple Campaign",
     category: "Social Campaign",
-    image: "/portfolio/as-botanics-couple-dark.jpg",
+    image: "/portfolio/as-botanics-couple-dark.webp",
   },
   {
     title: "Velora Perfume Visual",
     category: "Product Visual",
-    image: "/portfolio/as-botanics-velora.jpg",
+    image: "/portfolio/as-botanics-velora.webp",
   },
 ];
 
 const botanicsSupport = [
-  { title: "A&S Botanics Mobile View", image: "/portfolio/as-botanics-mobile-site.jpg" },
-  { title: "Founder Visiting Card", image: "/portfolio/as-botanics-cards.jpg" },
+  { title: "A&S Botanics Mobile View", image: "/portfolio/as-botanics-mobile-site.webp" },
+  { title: "Founder Visiting Card", image: "/portfolio/as-botanics-cards.webp" },
   { title: "Dastaan Mobile View", image: "/portfolio/dastaan-mobile-hero.jpg" },
-  { title: "Founder Visiting Card", image: "/portfolio/dastaan-cards.jpg" },
+  { title: "Founder Visiting Card", image: "/portfolio/dastaan-cards.webp" },
 ];
 
 const dastaanProducts = [

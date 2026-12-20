@@ -15,7 +15,7 @@ export default function WhyVorevix() {
         <div className="about-visual">
           <div className="about-image-card">
             <img
-              src="/about-founder.jpg"
+              src="/about-founder.webp"
               alt="Vorevix founder portrait"
               className="about-visual-image"
               loading="lazy"

@@ -18,7 +18,7 @@ function getCleanContactPayload(formData) {
 
 export async function submitContactLead(formData) {
   if (!SUPABASE_URL || !SUPABASE_ANON_KEY) {
-    throw new Error("Supabase environment variables missing hain.");
+    throw new Error("The contact form is not configured yet.");
   }
 
   const payload = getCleanContactPayload(formData);
@@ -37,17 +37,23 @@ export async function submitContactLead(formData) {
     throw new Error(await response.text());
   }
 
-  const emailResponse = await fetch(`${SUPABASE_URL}/functions/v1/contact-email`, {
-    method: "POST",
-    headers: {
-      ...SUPABASE_HEADERS,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(payload),
-  });
+  // The lead is already saved at this point, so a failed notification email
+  // must not tell the visitor that their message was lost.
+  try {
+    const emailResponse = await fetch(`${SUPABASE_URL}/functions/v1/contact-email`, {
+      method: "POST",
+      headers: {
+        ...SUPABASE_HEADERS,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(payload),
+    });
 
-  if (!emailResponse.ok) {
-    throw new Error(await emailResponse.text());
+    if (!emailResponse.ok) {
+      console.error("Contact notification email failed:", await emailResponse.text());
+    }
+  } catch (error) {
+    console.error("Contact notification email failed:", error);
   }
 
   return payload;
