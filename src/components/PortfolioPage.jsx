@@ -26,6 +26,33 @@ const brandCards = [
   },
 ];
 
+const websiteProjects = [
+  {
+    name: "A&S Botanics",
+    type: "Online perfume store",
+    theme: "botanics",
+    desktop: "/portfolio/as-botanics-site-desktop.webp",
+    mobile: "/portfolio/as-botanics-site-mobile.webp",
+    summary:
+      "A complete online store designed and developed by Vorevix: storefront, product catalogue, cart and checkout, built mobile-first.",
+    features: ["Product search", "Cart & checkout", "Order tracking", "WhatsApp chat"],
+    url: "https://aandsbotanics.com/",
+    urlLabel: "aandsbotanics.com",
+  },
+  {
+    name: "Dastaan",
+    type: "Online perfume store",
+    theme: "dastaan",
+    desktop: "/portfolio/dastaan-site-desktop.webp",
+    mobile: "/portfolio/dastaan-mobile-hero.jpg",
+    summary:
+      "A dark, premium storefront for the Dastaan fragrance collection, designed and developed by Vorevix around the brand's black and white identity.",
+    features: ["Product search", "Shop & cart", "Customer accounts", "Order tracking"],
+    url: "https://xn--dstaan-ita.com/",
+    urlLabel: "dàstaan.com",
+  },
+];
+
 const arshiLabels = [
   {
     title: "Arshi Mango Jam Label",
@@ -190,14 +217,17 @@ export default function PortfolioPage() {
           <span className="portfolio-eyebrow">Brand Portfolio</span>
           <h1>Our Portfolio</h1>
           <p>
-            Choose a brand to view the complete portfolio. Arshi covers food
-            packaging, A&S Botanics covers perfume visuals, and Dastaan brings a
-            premium perfume collection with products, posts, stickers and reels.
+            Online stores, branding, packaging and campaign visuals. See the
+            websites we designed and developed for A&S Botanics and Dastaan,
+            then choose a brand to view its complete portfolio.
           </p>
 
           <div className="portfolio-hero-actions">
-            <a className="portfolio-primary-link" href="#brand-selector">
-              Select Brand <ArrowRight size={18} />
+            <a className="portfolio-primary-link" href="#websites">
+              View Websites <ArrowRight size={18} />
+            </a>
+            <a className="portfolio-secondary-link" href="#brand-selector">
+              Select Brand
             </a>
             <a href="/contact" className="portfolio-secondary-link">
               Start a Project
@@ -212,6 +242,59 @@ export default function PortfolioPage() {
         >
           <img src="/portfolio/portfolio-brand-hero.jpg" alt="Arshi, A&S Botanics and Dastaan brand logos" />
         </a>
+      </section>
+
+      <section className="website-work" id="websites">
+        <div className="portfolio-section-heading">
+          <span className="portfolio-kicker">Websites</span>
+          <h2>Online stores we designed and developed.</h2>
+        </div>
+
+        <div className="website-grid">
+          {websiteProjects.map((site) => (
+            <article className={`website-card ${site.theme}`} key={site.name}>
+              <div className={`website-visual${site.desktop ? "" : " phone-only"}`}>
+                {site.desktop && (
+                  <div className="website-browser">
+                    <span className="website-browser-bar" aria-hidden="true">
+                      <i /><i /><i />
+                    </span>
+                    <img
+                      src={site.desktop}
+                      alt={`${site.name} website on desktop`}
+                      width="1440"
+                      height="900"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                )}
+                <img
+                  className="website-phone"
+                  src={site.mobile}
+                  alt={`${site.name} website on mobile`}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="website-body">
+                <span>{site.type}</span>
+                <h3>{site.name}</h3>
+                <p>{site.summary}</p>
+                <ul>
+                  {site.features.map((feature) => (
+                    <li key={feature}>{feature}</li>
+                  ))}
+                </ul>
+                {site.url && (
+                  <a href={site.url} target="_blank" rel="noopener noreferrer">
+                    Visit {site.urlLabel} <ExternalLink size={16} />
+                  </a>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
       </section>
 
       <section className="brand-selector" id="brand-selector">
