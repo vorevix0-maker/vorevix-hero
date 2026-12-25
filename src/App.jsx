@@ -177,7 +177,7 @@ const localBusinessSchema = {
   email: "contact@vorevix.com",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Mansehra",
+    addressLocality: "Islamabad",
     addressCountry: "PK",
   },
   areaServed: ["Australia", "New Zealand", "United Arab Emirates", "Pakistan"],

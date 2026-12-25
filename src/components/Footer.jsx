@@ -131,7 +131,7 @@ export default function Footer() {
             </a>
             <p>
               <MapPin size={23} aria-hidden="true" />
-              <span>Mansehra, Pakistan</span>
+              <span>Islamabad, Pakistan</span>
             </p>
           </address>
         </div>

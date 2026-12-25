@@ -7,7 +7,7 @@ import "./Contact.css";
 const contactItems = [
   {
     label: "Address",
-    value: "Mansehra, Pakistan",
+    value: "Islamabad, Pakistan",
     icon: MapPin,
   },
   {
