@@ -984,8 +984,8 @@
 
 .website-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 
 .website-card {
@@ -1000,10 +1000,14 @@
 
 .website-visual {
   position: relative;
-  height: 400px;
-  padding: 34px 34px 0;
+  height: 300px;
+  padding: 26px 24px 0;
   overflow: hidden;
   background: linear-gradient(140deg, #e9f1e6, #f8f4ea);
+}
+
+.website-card.pcs .website-visual {
+  background: linear-gradient(140deg, #dff1fb, #f2f6f8);
 }
 
 .website-card.dastaan .website-visual {
@@ -1041,7 +1045,7 @@
 
 .website-phone {
   position: absolute;
-  right: 30px;
+  right: 20px;
   bottom: -40px;
   width: 30%;
   height: auto;
@@ -1087,7 +1091,7 @@
   margin: 8px 0 10px;
   font-family: "Anton", "Arial Narrow", sans-serif;
   font-weight: 400;
-  font-size: 32px;
+  font-size: 28px;
   color: #111111;
 }
 
@@ -1131,6 +1135,12 @@
 
 .website-body a:hover {
   color: #ff6b00;
+}
+
+@media (max-width: 1100px) {
+  .website-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 860px) {

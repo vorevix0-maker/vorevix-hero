@@ -51,6 +51,18 @@ const websiteProjects = [
     url: "https://xn--dstaan-ita.com/",
     urlLabel: "dàstaan.com",
   },
+  {
+    name: "PCS Waterproofing",
+    type: "Service business website",
+    theme: "pcs",
+    desktop: "/portfolio/pcs-waterproofing-site-desktop.webp",
+    mobile: "/portfolio/pcs-waterproofing-site-mobile.webp",
+    summary:
+      "A lead-generation website for a roof waterproofing company in Karachi, designed and developed by Vorevix around service pages and free inspection requests.",
+    features: ["Service pages", "Quote & inspection requests", "Blog", "Call & WhatsApp"],
+    url: "https://pcswaterproofing.pk/",
+    urlLabel: "pcswaterproofing.pk",
+  },
 ];
 
 const arshiLabels = [
@@ -217,9 +229,10 @@ export default function PortfolioPage() {
           <span className="portfolio-eyebrow">Brand Portfolio</span>
           <h1>Our Portfolio</h1>
           <p>
-            Online stores, branding, packaging and campaign visuals. See the
-            websites we designed and developed for A&S Botanics and Dastaan,
-            then choose a brand to view its complete portfolio.
+            Websites, online stores, branding, packaging and campaign visuals.
+            See the websites we designed and developed for A&S Botanics, Dastaan
+            and PCS Waterproofing, then choose a brand to view its complete
+            portfolio.
           </p>
 
           <div className="portfolio-hero-actions">
@@ -247,7 +260,7 @@ export default function PortfolioPage() {
       <section className="website-work" id="websites">
         <div className="portfolio-section-heading">
           <span className="portfolio-kicker">Websites</span>
-          <h2>Online stores we designed and developed.</h2>
+          <h2>Websites we designed and developed.</h2>
         </div>
 
         <div className="website-grid">

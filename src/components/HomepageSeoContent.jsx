@@ -198,7 +198,7 @@ export default function HomepageSeoContent() {
       </div>
     </section>
 
-    <Block title="Selected Digital Work"><div className="homepage-feature"><img src="/portfolio/portfolio-brand-hero.jpg" alt="Selected Vorevix branding project" width="1200" height="675" loading="lazy" decoding="async"/><div><p>Our work combines business thinking, design and technical execution.</p><p>Each project begins with a specific challenge and is shaped around the requirements of the organisation, its audience and the intended outcome.</p><p>Recent projects include online stores and perfume branding for A&amp;S Botanics and Dastaan, and packaging and campaign visuals for Arshi Natural Products.</p><a className="homepage-text-link" href="/portfolio">View Our Portfolio <ArrowRight size={16} aria-hidden="true"/></a></div></div></Block>
+    <Block title="Selected Digital Work"><div className="homepage-feature"><img src="/portfolio/portfolio-brand-hero.jpg" alt="Selected Vorevix branding project" width="1200" height="675" loading="lazy" decoding="async"/><div><p>Our work combines business thinking, design and technical execution.</p><p>Each project begins with a specific challenge and is shaped around the requirements of the organisation, its audience and the intended outcome.</p><p>Recent projects include online stores and perfume branding for A&amp;S Botanics and Dastaan, a service website for PCS Waterproofing, and packaging and campaign visuals for Arshi Natural Products.</p><a className="homepage-text-link" href="/portfolio">View Our Portfolio <ArrowRight size={16} aria-hidden="true"/></a></div></div></Block>
 
     <section className="homepage-process-flow" aria-labelledby="homepage-process-title">
       <div className="homepage-process-heading">
